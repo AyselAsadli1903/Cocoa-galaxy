@@ -177,7 +177,93 @@
     "The contact details below are clearly marked prototype placeholders for demonstration purposes.": ["Les coordonnées ci-dessous sont des exemples fictifs, à titre de démonstration.", "I contatti qui sotto sono esempi fittizi, a scopo dimostrativo."],
     "Email (Placeholder)": ["E-mail (fictif)", "E-mail (esempio)"],
     "Phone (Placeholder)": ["Téléphone (fictif)", "Telefono (esempio)"],
-    "Select a workshop": ["Choisir un atelier", "Seleziona un workshop"]
+    "Select a workshop": ["Choisir un atelier", "Seleziona un workshop"],
+
+    /* --- Menu v2 --- */
+    "Chocolates & Sweets": ["Chocolats & douceurs", "Cioccolatini & dolci"],
+    "Show more": ["Voir plus", "Mostra di più"],
+    "Show less": ["Voir moins", "Mostra meno"],
+    "A short, intense shot with a golden crema.": ["Un shot court et intense à la crème dorée.", "Un caffè corto e intenso con crema dorata."],
+    "Ruby Rose Pralines": ["Pralines rubis à la rose", "Praline rubino alla rosa"],
+    "Naturally pink ruby chocolate with a whisper of Damascus rose.": ["Chocolat rubis naturellement rose, avec une touche de rose de Damas.", "Cioccolato rubino naturalmente rosa con un soffio di rosa di Damasco."],
+    "Strawberries in Ruby Chocolate": ["Fraises au chocolat rubis", "Fragole al cioccolato rubino"],
+    "Fresh strawberries dipped in silky pink ruby chocolate.": ["Fraises fraîches trempées dans un chocolat rubis rose et soyeux.", "Fragole fresche immerse in un setoso cioccolato rubino rosa."],
+    "Menton Lemon Tartlet": ["Tartelette au citron de Menton", "Tartelletta al limone di Mentone"],
+    "Bright lemon cream from nearby Menton on a cocoa shortcrust.": ["Crème vive au citron de Menton sur une pâte sablée au cacao.", "Crema al limone di Mentone su una frolla al cacao."],
+    "Rose & Raspberry Macarons": ["Macarons rose & framboise", "Macaron rosa & lampone"],
+    "€2.80 each": ["2,80 € pièce", "2,80 € l'uno"],
+    "Crisp, airy shells with a raspberry and rose ganache.": ["Coques croquantes et légères, ganache framboise et rose.", "Gusci croccanti e leggeri con ganache al lampone e rosa."],
+    "Double espresso, steamed milk and Damascus rose — our house favourite.": ["Double espresso, lait chaud et rose de Damas — le préféré de la maison.", "Doppio espresso, latte montato e rosa di Damasco — il preferito della casa."],
+    "Pistachio Cortado": ["Cortado à la pistache", "Cortado al pistacchio"],
+    "Espresso cut with warm pistachio milk, nutty and smooth.": ["Espresso adouci d'un lait chaud à la pistache, doux et gourmand.", "Espresso con latte caldo al pistacchio, morbido e nocciolato."],
+    "Affogato al Cioccolato": ["Affogato au chocolat", "Affogato al cioccolato"],
+    "Vanilla gelato drowned in hot espresso, with dark chocolate shavings.": ["Glace vanille noyée d'espresso chaud et copeaux de chocolat noir.", "Gelato alla vaniglia affogato nell'espresso caldo, con scaglie di fondente."],
+    "Hibiscus Rose": ["Hibiscus & rose", "Ibisco & rosa"],
+    "A ruby-red infusion of hibiscus petals and rose buds.": ["Une infusion rouge rubis de pétales d'hibiscus et de boutons de rose.", "Un infuso rosso rubino di petali di ibisco e boccioli di rosa."],
+    "Ceremonial Matcha Latte": ["Matcha latte cérémonial", "Matcha latte cerimoniale"],
+    "Stone-ground Japanese matcha whisked with steamed milk.": ["Matcha japonais moulu à la meule, fouetté avec du lait chaud.", "Matcha giapponese macinato a pietra, frullato con latte caldo."],
+    "Spiced Chai Latte": ["Chai latte épicé", "Chai latte speziato"],
+    "Black tea, cinnamon, cardamom and star anise, gently sweetened.": ["Thé noir, cannelle, cardamome et badiane, légèrement sucré.", "Tè nero, cannella, cardamomo e anice stellato, leggermente dolce."],
+    "Secret menu · Only 12 a day": ["Carte secrète · Seulement 12 par jour", "Menù segreto · Solo 12 al giorno"],
+    "The Monaco Moonstone": ["La Pierre de Lune de Monaco", "La Pietra di Luna di Monaco"],
+    "A rose and raspberry mousse dome hiding a molten ruby-chocolate core and a crunchy Menton-lemon praline “meteor”, dusted with edible stardust.": ["Un dôme de mousse rose et framboise cachant un cœur fondant de chocolat rubis et une « météorite » croquante praliné-citron de Menton, saupoudré de poussière d'étoiles comestible.", "Una cupola di mousse alla rosa e lampone che nasconde un cuore fuso di cioccolato rubino e una «meteora» croccante di pralinato al limone di Mentone, spolverata di polvere di stelle commestibile."],
+    "It is never on display — whisper its name to the barista and it is yours.": ["Elle n'est jamais en vitrine — murmurez son nom au barista et elle est à vous.", "Non è mai in vetrina — sussurra il suo nome al barista ed è tua."],
+    "€12.00": ["12,00 €", "12,00 €"],
+    "Pairs with a Rose Velvet Latte": ["À déguster avec un Latte velours à la rose", "Perfetta con un Latte vellutato alla rosa"],
+
+    /* --- Home v2 --- */
+    "Loved by guests from around the world": ["Adoré par des visiteurs du monde entier", "Amato da ospiti di tutto il mondo"],
+    "From Our Guest Book": ["Notre livre d'or", "Dal nostro libro degli ospiti"],
+    "Sweet Words from Our Guests": ["Les doux mots de nos visiteurs", "Dolci parole dai nostri ospiti"],
+    "Visitors from all over the world leave a note in our pink guest book. Here are a few of our favourites.": ["Des visiteurs du monde entier laissent un mot dans notre livre d'or rose. Voici quelques-uns de nos préférés.", "Visitatori da tutto il mondo lasciano un pensiero nel nostro libro rosa. Ecco alcuni dei nostri preferiti."],
+    "Guest book average": ["Moyenne du livre d'or", "Media del libro degli ospiti"],
+    "Sample guest reviews for this prototype.": ["Avis d'exemple pour ce prototype.", "Recensioni di esempio per questo prototipo."],
+    "The Rose Velvet Latte tastes exactly like a summer evening in Monaco. I came back the very next morning.": ["Le Latte velours à la rose a le goût d'une soirée d'été à Monaco. Je suis revenue dès le lendemain matin.", "Il Latte vellutato alla rosa sa proprio di una sera d'estate a Monaco. Sono tornata la mattina dopo."],
+    "We asked for the secret Moonstone and the whole table went silent. Unforgettable!": ["Nous avons demandé la Pierre de Lune secrète et toute la table s'est tue. Inoubliable !", "Abbiamo chiesto la Pietra di Luna segreta e tutto il tavolo è rimasto in silenzio. Indimenticabile!"],
+    "The prettiest café on the Riviera — and the chocolate is even better than the décor.": ["Le plus joli café de la Riviera — et le chocolat est encore meilleur que le décor.", "Il caffè più bello della Riviera — e il cioccolato è persino meglio dell'arredamento."],
+    "Our Saturday chocolate workshop was the highlight of the trip. We left with a box of our own bonbons.": ["L'atelier chocolat du samedi a été le meilleur moment du voyage. Nous sommes repartis avec une boîte de nos propres bonbons.", "Il workshop di cioccolato del sabato è stato il momento più bello del viaggio. Siamo usciti con una scatola dei nostri bonbon."],
+    "Calm, friendly staff and a cold brew that is genuinely smooth. The perfect pause between museums.": ["Une équipe calme et souriante, et un cold brew vraiment doux. La pause parfaite entre deux musées.", "Personale tranquillo e gentile e un cold brew davvero morbido. La pausa perfetta tra un museo e l'altro."],
+    "Pistachio clusters with an espresso — my new favourite pairing. The team made us feel at home.": ["Rochers pistache et espresso — mon nouvel accord préféré. L'équipe nous a fait sentir comme à la maison.", "Rocher al pistacchio con un espresso — il mio nuovo abbinamento preferito. Il team ci ha fatto sentire a casa."],
+    "Chocolate Creation": ["Création chocolat", "Creazione al cioccolato"],
+    "30-second pairing finder": ["Trouvez votre accord en 30 secondes", "Trova l'abbinamento in 30 secondi"],
+    "Find Your Cocoa Constellation": ["Trouvez votre constellation cacao", "Trova la tua costellazione di cacao"],
+    "Answer three tiny questions and the stars will choose your perfect drink and chocolate pairing.": ["Répondez à trois petites questions et les étoiles choisiront votre accord parfait boisson & chocolat.", "Rispondi a tre piccole domande e le stelle sceglieranno il tuo abbinamento perfetto tra bevanda e cioccolato."],
+    "Open now": ["Ouvert", "Aperto ora"],
+    "Open now · until 22:00": ["Ouvert · jusqu'à 22:00", "Aperto · fino alle 22:00"],
+    "Closed · opens at 09:00": ["Fermé · ouvre à 09:00", "Chiuso · apre alle 09:00"],
+    "Monaco time": ["heure de Monaco", "ora di Monaco"],
+    /* quiz */
+    "Question": ["Question", "Domanda"],
+    "of": ["sur", "di"],
+    "What's your mood today?": ["Quelle est votre humeur aujourd'hui ?", "Com'è il tuo umore oggi?"],
+    "Romantic": ["Romantique", "Romantico"],
+    "Adventurous": ["Aventureux", "Avventuroso"],
+    "Fresh": ["Plein d'énergie", "Fresco"],
+    "Cosy": ["Cocooning", "Accogliente"],
+    "How sweet should it be?": ["Quel niveau de douceur ?", "Quanto deve essere dolce?"],
+    "Delicate": ["Délicat", "Delicato"],
+    "Balanced": ["Équilibré", "Equilibrato"],
+    "Intense": ["Intense", "Intenso"],
+    "When are you visiting?": ["Quand venez-vous ?", "Quando ci vieni a trovare?"],
+    "Morning": ["Le matin", "Mattina"],
+    "Afternoon": ["L'après-midi", "Pomeriggio"],
+    "Evening": ["Le soir", "Sera"],
+    "Your constellation is": ["Votre constellation est", "La tua costellazione è"],
+    "Your pairing": ["Votre accord", "Il tuo abbinamento"],
+    "Drink": ["Boisson", "Bevanda"],
+    "Sweet": ["Douceur", "Dolce"],
+    "Try again": ["Recommencer", "Riprova"],
+    "See the full menu": ["Voir toute la carte", "Vedi il menù completo"],
+    "Show this screen at the counter for a little surprise ✨": ["Montrez cet écran au comptoir pour une petite surprise ✨", "Mostra questa schermata al bancone per una piccola sorpresa ✨"],
+    "The Rose Nebula": ["La Nébuleuse de la Rose", "La Nebulosa della Rosa"],
+    "Romantic, floral and softly sweet.": ["Romantique, florale et délicatement sucrée.", "Romantica, floreale e dolcemente zuccherata."],
+    "The Midnight Comet": ["La Comète de Minuit", "La Cometa di Mezzanotte"],
+    "Bold, daring and full of spark.": ["Audacieuse, intense et pétillante.", "Audace, intensa e piena di energia."],
+    "The Pistachio Moon": ["La Lune Pistache", "La Luna al Pistacchio"],
+    "Fresh, light and a little bit green.": ["Fraîche, légère et un brin verte.", "Fresca, leggera e un po' verde."],
+    "The Velvet Orbit": ["L'Orbite de Velours", "L'Orbita di Velluto"],
+    "Cosy, warm and deeply comforting.": ["Douce, chaleureuse et réconfortante.", "Calda, avvolgente e confortante."],
+    "Double Espresso": ["Double espresso", "Doppio espresso"]
   };
   var LANGS = ["en", "fr", "it"];
   var IDX = { fr: 0, it: 1 };
@@ -190,7 +276,7 @@
     var w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
       acceptNode: function (n) {
         var p = n.parentElement;
-        if (!p || /^(SCRIPT|STYLE)$/.test(p.tagName) || p.closest('.material-symbols-outlined')) return NodeFilter.FILTER_REJECT;
+        if (!p || /^(SCRIPT|STYLE)$/.test(p.tagName) || p.closest('.material-symbols-outlined,[data-noi18n]')) return NodeFilter.FILTER_REJECT;
         var k = n.nodeValue.replace(/\s+/g, ' ').trim();
         return T[k] ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT;
       }
@@ -214,7 +300,11 @@
     document.documentElement.lang = lang;
     document.querySelectorAll('.cg-lang').forEach(function (s) { s.value = lang; });
     store('cg-lang', lang);
+    CUR = lang;
+    document.dispatchEvent(new CustomEvent('cg:lang', { detail: lang }));
   }
+  var CUR = 'en';
+  window.cgT = function (en) { return CUR === 'en' || !T[en] ? en : T[en][IDX[CUR]]; };
 
   /* ---------- Theme ---------- */
   function setTheme(dark) {
@@ -248,5 +338,151 @@
     setTheme(document.documentElement.classList.contains('dark'));
     var saved = store('cg-lang');
     if (saved && saved !== 'en') setLang(saved); else document.querySelectorAll('.cg-lang').forEach(function (s) { s.value = 'en'; });
+    initMore();
+    initOpen();
+    initQuiz();
   });
+
+  /* ---------- Shared styles for the extras ---------- */
+  var css = document.createElement('style');
+  css.textContent =
+    '.cg-stars{position:absolute;inset:0;pointer-events:none;opacity:.9;' +
+    'background-image:radial-gradient(1.5px 1.5px at 12% 18%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 28% 72%,#ffd8e6 50%,transparent 51%),' +
+    'radial-gradient(1.5px 1.5px at 46% 34%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 63% 82%,#fff 50%,transparent 51%),' +
+    'radial-gradient(2px 2px at 78% 22%,#ffb0d0 50%,transparent 51%),radial-gradient(1px 1px at 90% 60%,#fff 50%,transparent 51%),' +
+    'radial-gradient(1px 1px at 8% 88%,#fff 50%,transparent 51%),radial-gradient(1.5px 1.5px at 55% 8%,#ffd8e6 50%,transparent 51%),' +
+    'radial-gradient(600px 300px at 85% 110%,rgba(255,162,202,.22),transparent 70%),radial-gradient(500px 260px at 0% -10%,rgba(144,69,104,.35),transparent 70%);' +
+    'animation:cgTwinkle 4s ease-in-out infinite alternate}' +
+    '@keyframes cgTwinkle{from{opacity:.55}to{opacity:1}}' +
+    '@media (prefers-reduced-motion:reduce){.cg-stars{animation:none}}' +
+    '.cg-more[hidden]{display:none!important}.cg-more:not([hidden]){animation:cgRise .45s ease both}' +
+    '@keyframes cgRise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}' +
+    '.cg-more-btn[aria-expanded="true"] .cg-more-icon{transform:rotate(180deg)}' +
+    '.cg-dot{width:8px;height:8px;border-radius:50%;background:#2fb67c;box-shadow:0 0 0 0 rgba(47,182,124,.6);animation:cgPulse 2s infinite}' +
+    '.cg-dot.closed{background:#c4686f;animation:none}' +
+    '@keyframes cgPulse{70%{box-shadow:0 0 0 8px rgba(47,182,124,0)}100%{box-shadow:0 0 0 0 rgba(47,182,124,0)}}' +
+    '.cg-reviews{scrollbar-width:thin}' +
+    '.cg-opt{display:flex;align-items:center;gap:.75rem;width:100%;text-align:left;padding:1rem 1.1rem;border-radius:1rem;border:1px solid rgba(255,176,208,.28);background:rgba(255,255,255,.05);color:#ffe8ef;font:600 15px "DM Sans",sans-serif;cursor:pointer;transition:all .2s}' +
+    '.cg-opt:hover,.cg-opt:focus-visible{background:rgba(255,162,202,.16);border-color:#ffb0d0;transform:translateY(-2px);outline:none}' +
+    '.cg-opt .material-symbols-outlined{color:#ffb0d0}' +
+    '.cg-step{animation:cgRise .4s ease both}' +
+    '.cg-pdot{height:6px;border-radius:9px;background:rgba(255,255,255,.2);transition:all .3s;width:22px}.cg-pdot.on{background:#ffb0d0;width:38px}' +
+    '.cg-qbtn{display:inline-flex;align-items:center;gap:.5rem;padding:.8rem 1.3rem;border-radius:999px;font:600 15px "DM Sans",sans-serif;cursor:pointer;transition:all .2s;text-decoration:none}' +
+    '.cg-qbtn.solid{background:#ffa2ca;color:#3d0024}.cg-qbtn.solid:hover{background:#ffd8e6}' +
+    '.cg-qbtn.ghost{border:1px solid rgba(255,176,208,.45);color:#ffe8ef;background:transparent}.cg-qbtn.ghost:hover{background:rgba(255,255,255,.08)}';
+  document.head.appendChild(css);
+
+  /* ---------- "Show more" on the menu ---------- */
+  function initMore() {
+    document.querySelectorAll('.cg-more-btn').forEach(function (btn) {
+      var box = document.getElementById(btn.getAttribute('aria-controls'));
+      if (!box) return;
+      btn.addEventListener('click', function () {
+        var open = box.hasAttribute('hidden');
+        if (open) box.removeAttribute('hidden'); else box.setAttribute('hidden', '');
+        btn.setAttribute('aria-expanded', String(open));
+        btn.querySelector('.cg-more-label').classList.toggle('hidden', open);
+        btn.querySelector('.cg-less-label').classList.toggle('hidden', !open);
+        btn.querySelector('.cg-more-count').classList.toggle('hidden', open);
+        if (!open) btn.closest('.menu-panel').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    });
+  }
+
+  /* ---------- Live "open now" status (Monaco time) ---------- */
+  function initOpen() {
+    var el = document.getElementById('cg-open');
+    if (!el) return;
+    function render() {
+      var hm;
+      try {
+        hm = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Monaco', hour: '2-digit', minute: '2-digit', hour12: false }).format(new Date());
+      } catch (e) { var d = new Date(); hm = d.getHours() + ':' + d.getMinutes(); }
+      var p = hm.split(':'), mins = (+p[0]) * 60 + (+p[1]);
+      var open = mins >= 9 * 60 && mins < 22 * 60;
+      el.querySelector('.cg-dot').classList.toggle('closed', !open);
+      el.querySelector('.cg-open-text').textContent =
+        cgT(open ? 'Open now · until 22:00' : 'Closed · opens at 09:00') + ' (' + cgT('Monaco time') + ' ' + hm + ')';
+    }
+    render();
+    setInterval(render, 30000);
+    document.addEventListener('cg:lang', render);
+  }
+
+  /* ---------- Cocoa Constellation pairing finder ---------- */
+  function initQuiz() {
+    var root = document.getElementById('cg-quiz');
+    if (!root) return;
+    var IMG = function (id) { return 'https://images.pexels.com/photos/' + id + '/pexels-photo-' + id + '.jpeg?auto=compress&cs=tinysrgb&w=600'; };
+    var C = {
+      rose:  { name: 'The Rose Nebula',    tag: 'Romantic, floral and softly sweet.',   icon: 'local_florist', drink: ['Rose Velvet Latte', 33851650],       sweet: ['Ruby Rose Pralines', 14275556] },
+      comet: { name: 'The Midnight Comet', tag: 'Bold, daring and full of spark.',      icon: 'flare',         drink: ['Double Espresso', 34109986],         sweet: ['Spiced Chilli Bonbons', 15550424] },
+      moon:  { name: 'The Pistachio Moon', tag: 'Fresh, light and a little bit green.', icon: 'nightlight',    drink: ['Ceremonial Matcha Latte', 5168518],  sweet: ['Pistachio White Chocolate Clusters', 31306673] },
+      orbit: { name: 'The Velvet Orbit',   tag: 'Cosy, warm and deeply comforting.',    icon: 'blur_circular', drink: ['Gourmet Hot Cocoa', 9823585],        sweet: ['Salted Caramel Truffles', 6213662] }
+    };
+    var Q = [
+      { q: "What's your mood today?", w: 2.5, o: [
+        ['Romantic', 'favorite', { rose: 1 }], ['Adventurous', 'local_fire_department', { comet: 1 }],
+        ['Fresh', 'eco', { moon: 1 }], ['Cosy', 'cloud', { orbit: 1 }]] },
+      { q: 'How sweet should it be?', w: 1, o: [
+        ['Delicate', 'spa', { moon: 1, rose: 1 }], ['Balanced', 'balance', { rose: 1, orbit: 1 }],
+        ['Intense', 'bolt', { comet: 1, orbit: 1 }]] },
+      { q: 'When are you visiting?', w: 1, o: [
+        ['Morning', 'wb_sunny', { comet: 1, moon: 1 }], ['Afternoon', 'wb_twilight', { rose: 1, moon: 1 }],
+        ['Evening', 'dark_mode', { orbit: 1, comet: 1 }]] }
+    ];
+    var step = 0, score = {}, first = null, result = null;
+    function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+    function dots() {
+      var h = '<div class="flex items-center gap-2 mb-5">';
+      for (var i = 0; i < Q.length; i++) h += '<span class="cg-pdot' + (i <= step ? ' on' : '') + '"></span>';
+      return h + '<span class="ml-2 font-label-md text-label-md text-[#dcb6c3]">' + esc(cgT('Question')) + ' ' + (step + 1) + ' ' + esc(cgT('of')) + ' ' + Q.length + '</span></div>';
+    }
+    function render() {
+      if (result) return renderResult();
+      var cur = Q[step];
+      var h = '<div class="cg-step">' + dots() +
+        '<h3 class="font-headline-sm text-headline-sm mb-5">' + esc(cgT(cur.q)) + '</h3><div class="grid grid-cols-1 sm:grid-cols-2 gap-3">';
+      cur.o.forEach(function (o, i) {
+        h += '<button type="button" class="cg-opt" data-i="' + i + '"><span class="material-symbols-outlined">' + o[1] + '</span>' + esc(cgT(o[0])) + '</button>';
+      });
+      root.innerHTML = h + '</div></div>';
+      root.querySelectorAll('.cg-opt').forEach(function (b) {
+        b.addEventListener('click', function () {
+          var o = cur.o[+b.getAttribute('data-i')];
+          if (step === 0) first = Object.keys(o[2])[0];
+          Object.keys(o[2]).forEach(function (k) { score[k] = (score[k] || 0) + o[2][k] * cur.w; });
+          step++;
+          if (step >= Q.length) {
+            var best = first;
+            Object.keys(score).forEach(function (k) { if (score[k] > score[best]) best = k; });
+            result = best;
+          }
+          render();
+        });
+      });
+    }
+    function mini(label, item) {
+      return '<div class="flex items-center gap-4 rounded-2xl bg-white/5 border border-[#ffb0d0]/20 p-3">' +
+        '<img src="' + IMG(item[1]) + '" alt="' + esc(cgT(item[0])) + '" class="w-20 h-20 rounded-xl object-cover shrink-0" loading="lazy">' +
+        '<div><span class="block font-label-sm text-label-sm uppercase tracking-wider text-[#ffb0d0]">' + esc(cgT(label)) + '</span>' +
+        '<span class="block font-title-md text-title-md mt-1">' + esc(cgT(item[0])) + '</span></div></div>';
+    }
+    function renderResult() {
+      var c = C[result];
+      root.innerHTML = '<div class="cg-step">' +
+        '<div class="flex items-center gap-4"><span class="material-symbols-outlined text-[#ffb0d0]" style="font-size:48px">' + c.icon + '</span>' +
+        '<div><span class="block font-label-md text-label-md text-[#dcb6c3]">' + esc(cgT('Your constellation is')) + '</span>' +
+        '<h3 class="font-headline-md text-headline-md">' + esc(cgT(c.name)) + '</h3></div></div>' +
+        '<p class="font-body-lg text-body-lg text-[#f3d3dd] mt-3">' + esc(cgT(c.tag)) + '</p>' +
+        '<span class="block font-label-lg text-label-lg mt-6 mb-3">' + esc(cgT('Your pairing')) + '</span>' +
+        '<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">' + mini('Drink', c.drink) + mini('Sweet', c.sweet) + '</div>' +
+        '<p class="font-body-sm text-body-sm text-[#dcb6c3] mt-5">' + esc(cgT('Show this screen at the counter for a little surprise ✨')) + '</p>' +
+        '<div class="flex flex-wrap gap-3 mt-6"><button type="button" class="cg-qbtn ghost" id="cg-again"><span class="material-symbols-outlined" style="font-size:18px">replay</span>' + esc(cgT('Try again')) + '</button>' +
+        '<a class="cg-qbtn solid" href="menu.html">' + esc(cgT('See the full menu')) + '<span class="material-symbols-outlined" style="font-size:18px">arrow_forward</span></a></div></div>';
+      root.querySelector('#cg-again').addEventListener('click', function () { step = 0; score = {}; first = null; result = null; render(); });
+    }
+    render();
+    document.addEventListener('cg:lang', render);
+  }
 })();
